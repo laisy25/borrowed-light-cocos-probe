@@ -109,7 +109,7 @@ node tools/postbuild.mjs
 CocosCreator.exe --project <repo>/cocos-probe --build "platform=web-mobile;debug=false;buildPath=project://build;outputName=web-mobile"
 ```
 
-底层只使用 `Graphics` 与 `Label`，没有自定义 shader、物理引擎、音频资源或第三方插件。
+底层只使用 `Graphics` 与 `Label`，没有自定义 shader、物理引擎、音频资源或第三方插件。引擎模块已裁剪到本探针实际需要的 2D/UI 子集（`base`、`2d`、`ui`、`graphics`、`affine-transform`、`intersection-2d`、`profiler`、`gfx-webgl`、`gfx-webgl2`、`custom-pipeline`），未打包 Spine、DragonBones、物理、音频、视频、WebView、瓦片地图、粒子、Tween、富文本或 Mask 模块；当前 `build/web-mobile` 为 20 个文件、约 1.84 MB。
 
 ## 验证命令
 
