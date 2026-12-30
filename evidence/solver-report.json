@@ -1,0 +1,47 @@
+{
+  "levelId": "probe-01",
+  "levelName": "灯室 01 · 试光",
+  "board": "5x5",
+  "groups": [
+    {
+      "id": "AB",
+      "initial": 0
+    },
+    {
+      "id": "C",
+      "initial": 0
+    },
+    {
+      "id": "DE",
+      "initial": 1
+    },
+    {
+      "id": "F",
+      "initial": 1
+    }
+  ],
+  "mirrors": 6,
+  "emitters": 2,
+  "receivers": 2,
+  "totalConfigs": 16,
+  "winningConfigs": [
+    {
+      "AB": 1,
+      "C": 1,
+      "DE": 0,
+      "F": 0
+    }
+  ],
+  "unique": true,
+  "shortestDistance": 4,
+  "par": 4,
+  "maxMoves": 6,
+  "targetTrace": {
+    "hits": [
+      2,
+      1
+    ],
+    "segments": 16,
+    "loops": false
+  }
+}

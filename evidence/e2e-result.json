@@ -1,0 +1,94 @@
+{
+  "environment": {
+    "node": "v24.14.0",
+    "chrome": "159.0.8154.113",
+    "viewport": "1280x720",
+    "headless": true,
+    "date": "2026-12-30T02:20:39.259Z"
+  },
+  "checks": [
+    {
+      "name": "canvas is visible",
+      "ok": true,
+      "detail": "{\"x\":0,\"y\":0,\"width\":1280,\"height\":720}"
+    },
+    {
+      "name": "canvas is 1280x720 at the top-left",
+      "ok": true,
+      "detail": "{\"x\":0,\"y\":0,\"width\":1280,\"height\":720}"
+    },
+    {
+      "name": "initial state: 0 moves",
+      "ok": true,
+      "detail": "{\"levelId\":\"probe-01\",\"moves\":0,\"maxMoves\":6,\"par\":4,\"solved\":false,\"groupStates\":{\"AB\":0,\"C\":0,\"DE\":1,\"F\":1},\"hits\":[0,0],\"loops\":false,\"segments\":3}"
+    },
+    {
+      "name": "real click toggles the AB link group",
+      "ok": true,
+      "detail": "{\"levelId\":\"probe-01\",\"moves\":1,\"maxMoves\":6,\"par\":4,\"solved\":false,\"groupStates\":{\"AB\":1,\"C\":0,\"DE\":1,\"F\":1},\"hits\":[0,0],\"loops\":false,\"segments\":14}"
+    },
+    {
+      "name": "clicking the second AB mirror toggles the same group",
+      "ok": true,
+      "detail": "{\"levelId\":\"probe-01\",\"moves\":2,\"maxMoves\":6,\"par\":4,\"solved\":false,\"groupStates\":{\"AB\":0,\"C\":0,\"DE\":1,\"F\":1},\"hits\":[0,0],\"loops\":false,\"segments\":3}"
+    },
+    {
+      "name": "keyboard R resets the room",
+      "ok": true,
+      "detail": "{\"levelId\":\"probe-01\",\"moves\":0,\"maxMoves\":6,\"par\":4,\"solved\":false,\"groupStates\":{\"AB\":0,\"C\":0,\"DE\":1,\"F\":1},\"hits\":[0,0],\"loops\":false,\"segments\":3}"
+    },
+    {
+      "name": "an empty cell click is ignored",
+      "ok": true,
+      "detail": "{\"levelId\":\"probe-01\",\"moves\":0,\"maxMoves\":6,\"par\":4,\"solved\":false,\"groupStates\":{\"AB\":0,\"C\":0,\"DE\":1,\"F\":1},\"hits\":[0,0],\"loops\":false,\"segments\":3}"
+    },
+    {
+      "name": "four real mouse clicks solve the room",
+      "ok": true,
+      "detail": "{\"levelId\":\"probe-01\",\"moves\":4,\"maxMoves\":6,\"par\":4,\"solved\":true,\"groupStates\":{\"AB\":1,\"C\":1,\"DE\":0,\"F\":0},\"hits\":[2,1],\"loops\":false,\"segments\":16}"
+    },
+    {
+      "name": "solved state is frozen against further clicks",
+      "ok": true,
+      "detail": "{\"levelId\":\"probe-01\",\"moves\":4,\"maxMoves\":6,\"par\":4,\"solved\":true,\"groupStates\":{\"AB\":1,\"C\":1,\"DE\":0,\"F\":0},\"hits\":[2,1],\"loops\":false,\"segments\":16}"
+    },
+    {
+      "name": "six wasted toggles fill the budget without winning",
+      "ok": true,
+      "detail": "{\"levelId\":\"probe-01\",\"moves\":6,\"maxMoves\":6,\"par\":4,\"solved\":false,\"groupStates\":{\"AB\":0,\"C\":0,\"DE\":1,\"F\":1},\"hits\":[0,0],\"loops\":false,\"segments\":3}"
+    },
+    {
+      "name": "the seventh toggle is rejected",
+      "ok": true,
+      "detail": "{\"levelId\":\"probe-01\",\"moves\":6,\"maxMoves\":6,\"par\":4,\"solved\":false,\"groupStates\":{\"AB\":0,\"C\":0,\"DE\":1,\"F\":1},\"hits\":[0,0],\"loops\":false,\"segments\":3}"
+    },
+    {
+      "name": "no console errors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no page errors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no failed requests",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no requests leave the local server",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "passed": 15,
+  "total": 15,
+  "consoleErrors": [],
+  "pageErrors": [],
+  "failedRequests": [],
+  "requestHosts": [
+    "127.0.0.1:58299"
+  ]
+}

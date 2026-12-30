@@ -1,0 +1,22 @@
+{
+  "name": "borrowed-light-probe",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "Bid-stage Cocos Creator 3.8.8 light-routing puzzle probe (original, synthetic; not a final task package)",
+  "scripts": {
+    "test:core": "node --test tools/test-core.mjs",
+    "solve": "node tools/solve-level.mjs",
+    "test:e2e": "node tools/e2e.mjs",
+    "serve": "node tools/serve.mjs",
+    "verify": "npm run test:core && npm run solve && npm run test:e2e",
+    "build": "powershell -NoProfile -ExecutionPolicy Bypass -File tools/build-web.ps1"
+  },
+  "devDependencies": {
+    "playwright-core": "1.66.1"
+  },
+  "engines": {
+    "node": ">=24.14"
+  }
+}

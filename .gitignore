@@ -1,0 +1,7 @@
+node_modules/
+.tmp/
+*.log
+cocos-probe/library/
+cocos-probe/temp/
+cocos-probe/local/
+cocos-probe/profiles/

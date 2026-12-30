@@ -1,0 +1,35 @@
+# Content license — CC BY 4.0
+
+Copyright (c) 2026 laisy25
+
+The following original content in this repository is licensed under the
+Creative Commons Attribution 4.0 International License (CC BY 4.0):
+
+- documentation (`README.md`, `THIRD_PARTY_NOTICES.md`, `evidence/*.txt`, `evidence/*.json`),
+- level data (`cocos-probe/assets/scripts/core/probeLevel.ts` and the numeric
+  tables it contains),
+- original visuals and reference images (`bid-assets/favicon.svg`,
+  `evidence/probe-initial.png`, `evidence/probe-solved.png`),
+- original test fixtures and expected values expressed as data.
+
+You are free to:
+
+- **Share** — copy and redistribute the material in any medium or format;
+- **Adapt** — remix, transform, and build upon the material for any purpose,
+  including commercial purposes and AI model training, evaluation and
+  fine-tuning.
+
+Under the following terms:
+
+- **Attribution** — You must give appropriate credit, provide a link to the
+  license, and indicate if changes were made. You may do so in any reasonable
+  manner, but not in any way that suggests the licensor endorses you or your
+  use.
+
+Full license text: <https://creativecommons.org/licenses/by/4.0/legalcode>
+
+The code files (`cocos-probe/assets/scripts/**`, `tools/**`, and the generated
+Cocos scripts in `cocos-probe/build/**` that were written by this project) are
+licensed under the MIT License; see `LICENSE`. The Cocos Engine runtime files
+inside `cocos-probe/build/web-mobile/cocos-js/` remain under their own terms
+(MIT); see `THIRD_PARTY_NOTICES.md`.
