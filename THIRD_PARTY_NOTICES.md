@@ -8,8 +8,8 @@ probe's own original code and content are licensed as described in `LICENSE`
 
 The prebuilt `cocos-probe/build/web-mobile/cocos-js/` files include the Cocos
 Engine runtime generated from Cocos Creator 3.8.8. The engine is distributed
-under the MIT License. Its copyright and license notices are preserved inside
-the generated bundle and in the Cocos Engine repository:
+under the MIT License; the full text and copyright notices are reproduced in
+[LICENSE-COCOS-ENGINE.md](LICENSE-COCOS-ENGINE.md). Source and upstream license:
 
 - <https://github.com/cocos/cocos-engine>
 - <https://github.com/cocos/cocos-engine/blob/v3.8.8/LICENSE.md>

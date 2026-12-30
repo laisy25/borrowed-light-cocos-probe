@@ -79,6 +79,7 @@ GitHub Pages 的公开版本也已用 Chrome 159 实测：4 次真实鼠标点�
 ├─ bid-assets/favicon.svg       原创 favicon
 ├─ LICENSE                      MIT（代码与测试）
 ├─ LICENSE-CONTENT              CC BY 4.0（文档、关卡数据、视觉与截图）
+├─ LICENSE-COCOS-ENGINE.md      Cocos Engine 3.8.8 的 MIT 全文
 └─ THIRD_PARTY_NOTICES.md       引擎与测试工具声明
 ```
 
@@ -130,7 +131,7 @@ node tools/e2e.mjs
 - 代码与测试：**MIT**，见 [LICENSE](LICENSE)。
 - 文档、关卡数据、视觉与截图：**CC BY 4.0**，见 [LICENSE-CONTENT](LICENSE-CONTENT)。
 - 两种许可均允许复制、改写、再分发并明确适用于 AI 模型训练、评测与基准测试；再分发时请保留许可与署名。
-- 构建产物包含 Cocos Engine 运行时（MIT）；Cocos Creator 编辑器与安装包不随仓库分发。测试依赖 `playwright-core`（Apache-2.0）只用于验收，不进入游戏运行时。详见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+- 构建产物包含 Cocos Engine 运行时（MIT；全文与版权声明见 [LICENSE-COCOS-ENGINE.md](LICENSE-COCOS-ENGINE.md)）；Cocos Creator 编辑器与安装包不随仓库分发。测试依赖 `playwright-core`（Apache-2.0）只用于验收，不进入游戏运行时。详见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
 
 ## 本探针不包含什么
 
