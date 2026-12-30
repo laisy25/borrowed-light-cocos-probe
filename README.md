@@ -53,6 +53,8 @@ npm run serve
 
 E2E 覆盖：真实点击联动组、同组第二面镜子、空单元格点击被忽略、`R` 重置、四步通关、通关后冻结、六步预算耗尽与第七步被拒、页面无报错、无站外请求。
 
+GitHub Pages 的公开版本也已用 Chrome 159 实测：4 次真实鼠标点击通关（`hits=[2,1]`），console/page error 为 0。截图见 [evidence/pages-live-solved.png](evidence/pages-live-solved.png)。
+
 ## 工程结构
 
 ```
